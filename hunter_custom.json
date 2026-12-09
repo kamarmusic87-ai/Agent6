@@ -1,0 +1,85 @@
+{
+  "brand_name": "Whoofstudio",
+  "services_description": "video editing, videografi, fotografi, audio mixing/recording, atau music production",
+  "categories": [
+    "Video",
+    "Foto",
+    "Audio"
+  ],
+  "location_query": "(Malang OR Batu OR Singosari OR remote OR Indonesia)",
+  "keywords": [
+    "butuh video editor",
+    "dicari videografer",
+    "freelance video editor",
+    "butuh fotografer",
+    "jasa foto produk",
+    "butuh audio engineer",
+    "dicari mixing mastering",
+    "freelance audio mixing",
+    "jasa rekaman",
+    "music producer freelance",
+    "butuh editor podcast",
+    "mencari jasa editing video",
+    "butuh pembuat konten video"
+  ],
+  "threads_api_keywords": [
+    "butuh video editor",
+    "dicari videografer",
+    "freelance video editor",
+    "butuh fotografer",
+    "jasa foto produk",
+    "butuh audio engineer",
+    "dicari mixing mastering",
+    "freelance audio mixing",
+    "jasa rekaman",
+    "music producer freelance",
+    "butuh editor podcast",
+    "mencari jasa editing video",
+    "butuh pembuat konten video"
+  ],
+  "sites": [
+    {
+      "platform": "Threads",
+      "query": "site:threads.com OR site:threads.net"
+    },
+    {
+      "platform": "Instagram",
+      "query": "site:instagram.com"
+    },
+    {
+      "platform": "LinkedIn",
+      "query": "site:linkedin.com/posts"
+    },
+    {
+      "platform": "LinkedIn",
+      "query": "site:linkedin.com/jobs/view"
+    },
+    {
+      "platform": "Projects.co.id",
+      "query": "site:projects.co.id/public/browse_projects"
+    },
+    {
+      "platform": "Sribu",
+      "query": "site:sribu.com"
+    },
+    {
+      "platform": "Upwork",
+      "query": "site:upwork.com/jobs OR site:upwork.com/freelance-jobs"
+    },
+    {
+      "platform": "Freelancer",
+      "query": "site:freelancer.com/projects"
+    },
+    {
+      "platform": "X",
+      "query": "site:x.com"
+    }
+  ],
+  "custom_rules": "",
+  "pitch_style": "Draf DM/komentar singkat dan profesional, dengan tepat satu ajakan tindak lanjut yang jelas untuk melihat portofolio.",
+  "ai_provider": "",
+  "gemini_model": "",
+  "openai_model": "",
+  "max_candidates_per_run": 50,
+  "max_searches_per_run": 48
+}

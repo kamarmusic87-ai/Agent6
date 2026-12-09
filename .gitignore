@@ -1,0 +1,15 @@
+config.php
+credentials.local.json
+credentials.local.json.*.tmp
+integration_status.json
+integration_status.json.*.tmp
+database.sqlite
+database.sqlite-shm
+database.sqlite-wal
+*.log
+node_modules/
+browser_posts.json
+browser_posts.json.*.tmp
+studio_state.json
+studio_state.json.*.tmp
+win-unpacked/

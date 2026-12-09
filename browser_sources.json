@@ -1,0 +1,78 @@
+{
+  "google_search_url": "https://www.google.com/search",
+  "rate_limit_ms": 1200,
+  "results_per_search": 5,
+  "max_searches_per_run": 48,
+  "max_candidates_per_run": 40,
+  "max_post_pages_per_run": 15,
+  "max_text_chars": 5000,
+  "location_query": "(Malang OR Batu OR Singosari OR remote OR Indonesia)",
+  "keywords": [
+    "butuh video editor",
+    "dicari videografer",
+    "freelance video editor",
+    "butuh fotografer",
+    "jasa foto produk",
+    "butuh audio engineer",
+    "dicari mixing mastering",
+    "freelance audio mixing",
+    "jasa rekaman",
+    "music producer freelance",
+    "butuh editor podcast",
+    "mencari jasa editing video",
+    "butuh pembuat konten video"
+  ],
+  "threads_api_keywords": [
+    "butuh video editor",
+    "dicari videografer",
+    "freelance video editor",
+    "butuh fotografer",
+    "jasa foto produk",
+    "butuh audio engineer",
+    "dicari mixing mastering",
+    "freelance audio mixing",
+    "jasa rekaman",
+    "music producer freelance",
+    "butuh editor podcast",
+    "mencari jasa editing video",
+    "butuh pembuat konten video"
+  ],
+  "sites": [
+    {
+      "platform": "Threads",
+      "query": "site:threads.com OR site:threads.net"
+    },
+    {
+      "platform": "Instagram",
+      "query": "site:instagram.com"
+    },
+    {
+      "platform": "LinkedIn",
+      "query": "site:linkedin.com/posts"
+    },
+    {
+      "platform": "LinkedIn",
+      "query": "site:linkedin.com/jobs/view"
+    },
+    {
+      "platform": "Projects.co.id",
+      "query": "site:projects.co.id/public/browse_projects"
+    },
+    {
+      "platform": "Sribu",
+      "query": "site:sribu.com"
+    },
+    {
+      "platform": "Upwork",
+      "query": "site:upwork.com/jobs OR site:upwork.com/freelance-jobs"
+    },
+    {
+      "platform": "Freelancer",
+      "query": "site:freelancer.com/projects"
+    },
+    {
+      "platform": "X",
+      "query": "site:x.com"
+    }
+  ]
+}

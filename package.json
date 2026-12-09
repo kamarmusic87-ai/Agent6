@@ -1,0 +1,13 @@
+{
+  "name": "whoofstudio-browser-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "configure": "node configure_agent.mjs",
+    "browser:scan": "node browser_agent.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
